@@ -22,7 +22,7 @@ https://vpm.logiccuteguy.com/index.json
 | `com.logiccuteguy.streamdata` (StreamData - Web Texture Streaming) | [LogicCuteGuy/StreamData](https://github.com/LogicCuteGuy/StreamData) | **0.0.1** |
 | `com.logiccuteguy.zonedraw` (ZoneDraw - Click-to-Draw Zones & Barriers) | [LogicCuteGuy/ZoneDraw](https://github.com/LogicCuteGuy/ZoneDraw) | **0.1.0** |
 | `com.logiccuteguy.uihud` (UIHUD) | [LogicCuteGuy/UIHUD](https://github.com/LogicCuteGuy/UIHUD) | 0.1.0, 0.1.1, 0.1.2, **0.2.0** |
-| `com.logiccuteguy.wasm2hlsl` (WASM2HLSL for UdonSharp) | [LogicCuteGuy/WASM2HLSL](https://github.com/LogicCuteGuy/WASM2HLSL) | 0.1.0, 0.2.0, 0.2.1, 0.2.2, 0.2.3, **0.2.4** |
+| `com.logiccuteguy.wasm2hlsl` (WASM2HLSL for UdonSharp) | [LogicCuteGuy/WASM2HLSL](https://github.com/LogicCuteGuy/WASM2HLSL) | 0.1.0, 0.2.0, 0.2.1, 0.2.2, 0.2.3, 0.2.4, **0.2.5** |
 | `com.unity.scriptablebuildpipeline` (LCGUdonSharp compatibility) | [LogicCuteGuy/LCGUdonSharp](https://github.com/LogicCuteGuy/LCGUdonSharp/releases/tag/sbp-compatibility-1.21.26) | **1.21.26** |
 
 ## Rebuild locally
